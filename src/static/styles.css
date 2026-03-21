@@ -65,13 +65,37 @@ section h3 {
   background-color: #f9f9f9;
 }
 
-.activity-card h4 {
-  margin-bottom: 10px;
-  color: #0066cc;
+.activity-card li {
+  margin-bottom: 5px;
 }
 
-.activity-card p {
-  margin-bottom: 8px;
+.participants-list {
+  list-style-type: none;
+  margin-left: 20px;
+  margin-top: 10px;
+  padding-left: 0;
+}
+
+.delete-btn {
+  background: none;
+  border: none;
+  color: #c62828;
+  cursor: pointer;
+  font-size: 16px;
+  margin-left: 10px;
+  padding: 2px 5px;
+  border-radius: 3px;
+  transition: background-color 0.2s;
+}
+
+.delete-btn:hover {
+  background-color: #ffebee;
+}
+
+.no-participants {
+  font-style: italic;
+  color: #666;
+  margin-top: 10px;
 }
 
 .form-group {
